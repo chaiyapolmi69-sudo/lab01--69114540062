@@ -1,0 +1,5 @@
+git clone https://github.com/chaiyapolmi69-sudo/lab01--69114540062.git
+python main.py
+git add .
+git commit -m "Add main.py and notes"
+git push
